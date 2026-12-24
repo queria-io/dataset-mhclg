@@ -1,0 +1,15 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 指標の一覧（貧困度指標 2025 年版）
+description: |-
+  貧困度指標 2025 年版の 16 指標です。1 行が 1 指標です。総合の指標 imd は、7 分野の指標を重みを付けて合わせたものです。
+primary_key: [index_id]
+sources: [iod_2025]
+columns:
+  - name: index_id
+    title: 指標 ID
+    description: 配布元の略称か、英語名を小文字にしたもの
+  - name: name
+    title: 指標の名前（英語）
+  - name: index_type
+    title: 種類
+    description: overall は総合、domain は総合を構成する 7 分野、subdomain は分野の内訳、supplementary は子どもと高齢者の所得の指標

@@ -1,0 +1,25 @@
+name: "mhclg"
+version: "1.0.0"
+
+profile: "mhclg"
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros", "shared/macros"]
+
+vars:
+  public_names: true
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  mhclg:
+    +database: mhclg
+    +materialized: table
+    deprivation:
+      raw:
+        +materialized: ephemeral
+      stg:
+        +materialized: ephemeral

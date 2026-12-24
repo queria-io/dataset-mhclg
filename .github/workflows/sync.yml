@@ -1,0 +1,26 @@
+name: Apply
+
+on:
+  push:
+    branches: [main]
+  # 3 か月に 1 回。訂正版が出たときに取り込む
+  schedule:
+    - cron: "41 4 5 1,4,7,10 *"
+  workflow_dispatch:
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    # Queria への書き込みは GitHub Actions の OIDC で 1 時間のトークンを取って行う
+    permissions:
+      contents: read
+      id-token: write
+    uses: queria-io/dataset-shared/.github/workflows/sync.yml@main
+    with:
+      dataset_name: mhclg
+      timeout_minutes: 15
+    secrets:
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}

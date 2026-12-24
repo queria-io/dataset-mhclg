@@ -1,0 +1,33 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 貧困度指標（2025 年版、小地域別）
+description: |-
+  イングランドの貧困度指標（English Indices of Deprivation）2025 年版の点数・順位・十分位です。1 行が 1 小地域（LSOA）の 1 指標です。
+
+  - 指標は 16 あります。index_id で 1 つに絞ってから使ってください。総合の指標は imd です
+  - 順位は 1 が最も貧困で、33,755 が最も貧困でない小地域です。十分位は 1 が最も貧困な 10% です
+  - 点数を割合として読めるのは income・employment・idaci・idaopi だけです。該当する人口の割合（0〜1）で、2 倍なら 2 倍の人が該当します。ほかの指標の点数は大きさの比を比べられないので、順位か十分位を使ってください
+  - 小地域の状態を表す指標で、住んでいる人が全員貧困という意味ではありません
+  - 対象はイングランドだけです。ウェールズ・スコットランド・北アイルランドは別の指標を作っていて、順位を直接比べられません
+  - 2019 年版より前とは作り方と小地域の区分が違うので、順位や点数の差を変化とみなせません
+primary_key: [index_id, lsoa_code]
+sources: [iod_2025]
+columns:
+  - name: index_id
+    title: 指標 ID
+    description: indices_2025 の index_id と同じ。例は imd（総合）、income（所得）、crime（犯罪）
+    dimension: categorical
+  - name: lsoa_code
+    title: 小地域コード
+    description: LSOA（Lower layer Super Output Area）の 2021 年のコード。small_areas_2025 の lsoa_code と同じ
+  - name: score
+    title: 点数
+    description: 大きいほど貧困。income・employment・idaci・idaopi は人口に占める割合（0〜1）
+  - name: rank
+    title: 順位
+    description: 1 が最も貧困、33,755 が最も貧困でない
+  - name: decile
+    title: 十分位
+    description: 1 が最も貧困な 10%、10 が最も貧困でない 10%
+  - name: source_url
+    title: 出典 URL
+    description: MHCLG の公表ページ
