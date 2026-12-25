@@ -6,10 +6,20 @@ primary_key: [index_id]
 sources: [iod_2025]
 columns:
   - name: index_id
-    title: 指標 ID
-    description: 配布元の略称か、英語名を小文字にしたもの
+    title:
+      ja: 指標 ID
+      en: Index ID
+    description:
+      ja: 配布元の略称か、英語名を小文字にしたもの
+      en: The publisher's abbreviation, or the English name in lowercase
   - name: name
-    title: 指標の名前（英語）
+    title:
+      ja: 指標の名前（英語）
+      en: Index name (English)
   - name: index_type
-    title: 種類
-    description: overall は総合、domain は総合を構成する 7 分野、subdomain は分野の内訳、supplementary は子どもと高齢者の所得の指標
+    title:
+      ja: 種類
+      en: Kind
+    description:
+      ja: overall は総合、domain は総合を構成する 7 分野、subdomain は分野の内訳、supplementary は子どもと高齢者の所得の指標
+      en: overall is the composite index, domain is the 7 domains that make up the composite, subdomain is the breakdown of a domain, and supplementary is the indices of income deprivation affecting children and older people

@@ -9,28 +9,62 @@ primary_key: [lsoa_code]
 sources: [iod_2025]
 columns:
   - name: lsoa_code
-    title: 小地域コード
-    description: LSOA（Lower layer Super Output Area）の 2021 年のコード。E01 で始まる 9 桁
+    title:
+      ja: 小地域コード
+      en: Small area code
+    description:
+      ja: LSOA（Lower layer Super Output Area）の 2021 年のコード。E01 で始まる 9 桁
+      en: 2021 code of the LSOA (Lower layer Super Output Area). 9 characters starting with E01
   - name: lsoa_name
-    title: 小地域名（英語）
-    description: 自治体名に番号を付けた名前。例は Hartlepool 009A
+    title:
+      ja: 小地域名（英語）
+      en: Small area name (English)
+    description:
+      ja: 自治体名に番号を付けた名前。例は Hartlepool 009A
+      en: Name made of the local authority name and a number. An example is Hartlepool 009A
   - name: local_authority_code
-    title: 自治体コード
-    description: 地方自治体（Local Authority District）の 2024 年のコード
+    title:
+      ja: 自治体コード
+      en: Local authority code
+    description:
+      ja: 地方自治体（Local Authority District）の 2024 年のコード
+      en: 2024 code of the local authority (Local Authority District)
   - name: local_authority_name
-    title: 自治体名（英語）
+    title:
+      ja: 自治体名（英語）
+      en: Local authority name (English)
   - name: population
-    title: 総人口
-    description: 2022 年半ば
+    title:
+      ja: 総人口
+      en: Total population
+    description:
+      ja: 2022 年半ば
+      en: Mid-2022
   - name: population_aged_0_to_15
-    title: 0〜15 歳の人口
-    description: 配布元の表記は Dependent Children aged 0-15。2022 年半ば
+    title:
+      ja: 0〜15 歳の人口
+      en: Population aged 0-15
+    description:
+      ja: 配布元の表記は Dependent Children aged 0-15。2022 年半ば
+      en: Labeled Dependent Children aged 0-15 by the publisher. Mid-2022
   - name: population_aged_60_and_over
-    title: 60 歳以上の人口
-    description: 2022 年半ば
+    title:
+      ja: 60 歳以上の人口
+      en: Population aged 60 and over
+    description:
+      ja: 2022 年半ば
+      en: Mid-2022
   - name: population_aged_18_to_66
-    title: 18〜66 歳の人口
-    description: 雇用の指標の計算に使う生産年齢人口。2022 年半ば
+    title:
+      ja: 18〜66 歳の人口
+      en: Population aged 18-66
+    description:
+      ja: 雇用の指標の計算に使う生産年齢人口。2022 年半ば
+      en: Working-age population used to calculate the employment indicators. Mid-2022
   - name: source_url
-    title: 出典 URL
-    description: MHCLG の公表ページ
+    title:
+      ja: 出典 URL
+      en: Source URL
+    description:
+      ja: MHCLG の公表ページ
+      en: MHCLG publication page
