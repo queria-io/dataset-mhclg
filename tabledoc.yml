@@ -1,6 +1,8 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: mhclg
-title: 英国住宅・コミュニティ・地方自治省（MHCLG）の統計
+title:
+  ja: 英国住宅・コミュニティ・地方自治省（MHCLG）の統計
+  en: Statistics of the UK Ministry of Housing, Communities and Local Government (MHCLG)
 description: |-
   英国の住宅・コミュニティ・地方自治省（MHCLG）が公表する統計です。イングランドの貧困度指標（English Indices of Deprivation）2025 年版を、33,755 の小地域（LSOA、平均で約 1,700 人）ごとに持ちます。
 
@@ -40,6 +42,9 @@ contributors:
     roles: [rightsHolder]
 
 update_frequency: irregular
+spatial_coverage: [GB-ENG]
 schemas:
   - name: deprivation
-    title: 貧困度指標
+    title:
+      ja: 貧困度指標
+      en: Indices of Deprivation

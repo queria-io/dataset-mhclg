@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 貧困度指標（2025 年版、小地域別）
+title:
+  ja: 貧困度指標（2025 年版、小地域別）
+  en: Indices of Deprivation 2025 by small area
 description: |-
   イングランドの貧困度指標（English Indices of Deprivation）2025 年版の点数・順位・十分位です。1 行が 1 小地域（LSOA）の 1 指標です。
 
