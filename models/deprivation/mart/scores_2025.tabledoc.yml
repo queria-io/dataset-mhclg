@@ -13,21 +13,45 @@ primary_key: [index_id, lsoa_code]
 sources: [iod_2025]
 columns:
   - name: index_id
-    title: 指標 ID
-    description: indices_2025 の index_id と同じ。例は imd（総合）、income（所得）、crime（犯罪）
+    title:
+      ja: 指標 ID
+      en: Index ID
+    description:
+      ja: indices_2025 の index_id と同じ。例は imd（総合）、income（所得）、crime（犯罪）
+      en: Same as index_id in indices_2025. Examples are imd (overall), income, and crime
     dimension: categorical
   - name: lsoa_code
-    title: 小地域コード
-    description: LSOA（Lower layer Super Output Area）の 2021 年のコード。small_areas_2025 の lsoa_code と同じ
+    title:
+      ja: 小地域コード
+      en: Small area code
+    description:
+      ja: LSOA（Lower layer Super Output Area）の 2021 年のコード。small_areas_2025 の lsoa_code と同じ
+      en: 2021 code of the LSOA (Lower layer Super Output Area). Same as lsoa_code in small_areas_2025
   - name: score
-    title: 点数
-    description: 大きいほど貧困。income・employment・idaci・idaopi は人口に占める割合（0〜1）
+    title:
+      ja: 点数
+      en: Score
+    description:
+      ja: 大きいほど貧困。income・employment・idaci・idaopi は人口に占める割合（0〜1）
+      en: Higher means more deprived. income, employment, idaci, and idaopi are proportions of the population (0-1)
   - name: rank
-    title: 順位
-    description: 1 が最も貧困、33,755 が最も貧困でない
+    title:
+      ja: 順位
+      en: Ranking
+    description:
+      ja: 1 が最も貧困、33,755 が最も貧困でない
+      en: 1 is the most deprived, and 33,755 is the least deprived
   - name: decile
-    title: 十分位
-    description: 1 が最も貧困な 10%、10 が最も貧困でない 10%
+    title:
+      ja: 十分位
+      en: Decile
+    description:
+      ja: 1 が最も貧困な 10%、10 が最も貧困でない 10%
+      en: 1 is the most deprived 10%, and 10 is the least deprived 10%
   - name: source_url
-    title: 出典 URL
-    description: MHCLG の公表ページ
+    title:
+      ja: 出典 URL
+      en: Source URL
+    description:
+      ja: MHCLG の公表ページ
+      en: MHCLG publication page

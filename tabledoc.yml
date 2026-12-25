@@ -39,6 +39,7 @@ contributors:
     url: https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government
     roles: [rightsHolder]
 
+spatial_coverage: [GB]
 update_frequency: irregular
 schemas:
   - name: deprivation
