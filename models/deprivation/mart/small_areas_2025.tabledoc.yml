@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 小地域の一覧（貧困度指標 2025 年版）
+title:
+  ja: 小地域の一覧（貧困度指標 2025 年版）
+  en: List of small areas (Indices of Deprivation 2025)
 description: |-
   貧困度指標 2025 年版の対象になったイングランドの小地域（LSOA）33,755 件です。1 行が 1 小地域です。
 

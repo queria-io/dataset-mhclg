@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 指標の一覧（貧困度指標 2025 年版）
+title:
+  ja: 指標の一覧（貧困度指標 2025 年版）
+  en: List of indices (Indices of Deprivation 2025)
 description: |-
   貧困度指標 2025 年版の 16 指標です。1 行が 1 指標です。総合の指標 imd は、7 分野の指標を重みを付けて合わせたものです。
 primary_key: [index_id]
