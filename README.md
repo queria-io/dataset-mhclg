@@ -34,3 +34,7 @@ WHERE index_id = 'imd'
 GROUP BY ALL
 ORDER BY share DESC NULLS LAST;
 ```
+
+## ライセンス
+
+このリポジトリのコードのライセンスは [MIT](LICENSE.md) です。データには適用されません。データの利用条件は、出典の説明を確認してください。
