@@ -10,16 +10,27 @@ description: |-
 
   出典は MHCLG です。値は MHCLG が公表した数値のままで、Queria が横に並んだ指標を縦長の表に直しています。
 topics:
-  - 英国
-  - イギリス
-  - イングランド
-  - MHCLG
-  - 貧困
-  - 貧困度指標
-  - Indices of Deprivation
-  - IMD
-  - 小地域
-  - LSOA
+  ja:
+    - 英国
+    - イギリス
+    - イングランド
+    - MHCLG
+    - 貧困
+    - 貧困度指標
+    - Indices of Deprivation
+    - IMD
+    - 小地域
+    - LSOA
+  en:
+    - United Kingdom
+    - England
+    - MHCLG
+    - poverty
+    - deprivation indices
+    - Indices of Deprivation
+    - IMD
+    - small areas
+    - LSOA
 language: ja
 
 licenses:
