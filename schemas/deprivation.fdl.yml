@@ -1,0 +1,5 @@
+$schema: https://fdl.queria.io/schemas/schema/v1.json
+schema: deprivation
+title:
+  ja: 貧困度指標
+  en: Indices of Deprivation

@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: deprivation.small_areas_2025
 title:
   ja: 小地域の一覧（貧困度指標 2025 年版）
   en: List of small areas (Indices of Deprivation 2025)
